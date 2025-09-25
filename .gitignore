@@ -1,0 +1,8 @@
+.DS_Store
+.bundle
+.env
+.idea
+.ruby-version
+.tool-versions
+.vscode
+pkg
